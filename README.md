@@ -117,6 +117,48 @@ Repositorios:
 | **Miércoles 29** | Comencé la investigación del ecosistema **Nuxt** y la herramienta **Nuxt Studio**. Estudié sus características, integración con repositorios, y flujo de trabajo. |
 | **Jueves 30** | Continué investigando **Nuxt Studio**. Realicé un despliegue completo de **Nuxt Studio** en el Mini PC del servidor de la empresa, implementando **autenticación con GitLab local** para integración con el flujo de trabajo del equipo. |
 
+### Mayo 2026
+
+#### Semana 9
+
+| Día | Actividad |
+|---|---|
+| **Lunes 4** | El tutor de la empresa me comentó que iban a montar una web con **Nuxt Studio** para que varios usuarios pudieran editar documentación, cada uno en su propia rama, y me pidió ayudar. Empecé investigando **Nuxt 4** y mirando las diferencias respecto a Nuxt 3 para ponerme al día. |
+| **Martes 5** | Día de tutoría en el instituto. |
+| **Miércoles 6** | Levanté en local la plantilla **Nuxt-Prisma-Auth-Role** que ya teníamos en el equipo. Configuré el `docker-compose` (PostgreSQL + app), apliqué las migraciones de Prisma y lancé el seed para tener los usuarios de prueba. |
+| **Jueves 7** | Estuve mirando el esquema de Prisma y cómo está montado el sistema de roles. También revisé el middleware que se encarga de restringir páginas según el rol. |
+| **Viernes 8** | Probé los endpoints de autenticación y de gestión de usuarios entrando con cuentas de distintos roles para ver qué podía hacer cada uno. |
+
+#### Semana 10
+
+| Día | Actividad |
+|---|---|
+| **Lunes 11** | Seguí estudiando la plantilla, sobre todo los composables de sesión y de roles (`useAppUserSession`, `useRole`). Hice algunas pruebas para ver cómo se usan desde los componentes. |
+| **Martes 12** | Estuve mirando cómo funciona **Nuxt Studio**, la integración con Nuxt Content y cómo guarda los cambios contra un repositorio Git. |
+| **Miércoles 13** | Estuve mirando cómo funciona **Nuxt Content**. Vi cómo organiza los archivos `.md` y cómo se renderizan en las páginas. Quería entenderlo bien antes de meterme con la parte de varias documentaciones. |
+| **Jueves 14** | Investigué la API de GitLab (con una instancia local) para crear ramas y commits desde la propia app. La idea es que cada usuario trabaje en su rama sin pisar al resto. |
+| **Viernes 15** | Día de tutoría en el instituto. |
+
+#### Semana 11
+
+| Día | Actividad |
+|---|---|
+| **Lunes 18** | Más pruebas con **Nuxt Studio** en `Nuxt-Studio-Test`, sobre todo viendo cómo guardaba los cambios contra el repositorio. |
+| **Martes 19** | El tutor me pidió unos arreglos en un repo suyo, `campusdigitalfp_email_sender` (una herramienta en Python para enviar correos a partir de un CSV). |
+| **Miércoles 20** | Seguí investigando la plantilla de Nuxt, probando a crear una página nueva protegida por roles. |
+| **Jueves 21** | Estuve viendo cómo añadir un rol nuevo y conectarlo con los menús y los permisos. |
+| **Viernes 22** | Más tutoriales sobre Nuxt Studio y pruebas con el editor visual. |
+
+#### Semana 12
+
+| Día | Actividad |
+|---|---|
+| **Lunes 25** | Ausencia. |
+| **Martes 26** | El tutor me asignó una nueva tarea. Debo integrar la api de Moodle en un proyecto Laravel. Empecé montando el servicio para las peticiones a la API. |
+| **Miércoles 27** | Hice la creación de usuarios en Moodle. Si el usuario ya existe se marca como procesado y no se duplica. |
+| **Jueves 28** | Enganché el servicio al alta de docentes para sustituir el CSV de Moodle, y probé el flujo dando de alta varios. |
+| **Viernes 29** | Pruebas contra el Moodle de pruebas y revisión de los logs. |
+
 ## Anexo — Repositorios relacionados
 
 | Repositorio | Descripción |
