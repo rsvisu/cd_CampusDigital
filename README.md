@@ -159,10 +159,24 @@ Repositorios:
 | **Jueves 28** | Enganché el servicio al alta de docentes para sustituir el CSV de Moodle, y probé el flujo dando de alta varios. |
 | **Viernes 29** | Pruebas contra el Moodle de pruebas y revisión de los logs. |
 
+### Junio 2026
+
+#### Semana 13
+
+| Día | Actividad |
+|---|---|
+| **Lunes 1** | Empecé a trabajar en el dev setup de `fp-virtual-gestion-docentes` para tener el entorno local bien configurado con Docker. |
+| **Martes 2** | Seguí con el dev setup, ajustando el docker-compose y las variables de entorno. Fueron surgiendo algunos bugs al levantar el proyecto. |
+| **Miércoles 3** | Estuve solucionando los bugs que habían aparecido durante la configuración. |
+| **Jueves 4** | Más arreglos y empecé a repasar la integración de la **API de Moodle** para continuar con ese trabajo. |
+| **Viernes 5** | Seguí con la integración de la API de Moodle, probando los endpoints y ajustando el servicio. |
+
 ## Anexo — Repositorios relacionados
 
 | Repositorio | Descripción |
 |---|---|
+| [fp-virtual-gestion-docentes](https://github.com/FPVirtual/fp-virtual-gestion-docentes) | Aplicación Laravel + Vue para la gestión del profesorado en FP virtual en Aragón. Integra la API REST de Moodle para el alta automática de docentes. |
 | [Nueva_Documentacion](https://github.com/FPVirtual/Nueva_Documentacion) | Proyecto de documentación interna usando **Astro + Starlight** con sincronización automática de contenido desde repositorio externo, Docker, Nginx, y GitHub Actions para auto-deploy. |
+| [campusdigitalfp_email_sender](https://github.com/rsvisu/campusdigitalfp_email_sender) | Herramienta en Python para enviar correos a partir de un CSV usando SMTP. |
 | [CD_HerramientasDocumentacion](https://github.com/rsvisu/CD_HerramientasDocumentacion) *(privado)* | Pruebas con VuePress (tema default, Hope y Plume) y otras herramientas de documentación. |
 | [CD_AprendizajeVue](https://github.com/rsvisu/CD_AprendizajeVue) | Ejercicios y código de los ejercicios realizados para aprender Vue. |
